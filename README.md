@@ -58,5 +58,3 @@ Author
 Abhijit Mondal – GitHub
  • LinkedIn
 
-
-This project is licensed under the MIT License.
