@@ -170,3 +170,5 @@ export default function Header({ sidebarOpen, setSidebarOpen }: HeaderProps) {
     </header>
   );
 }
+
+// header.tsx
